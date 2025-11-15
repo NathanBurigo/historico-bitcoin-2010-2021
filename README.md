@@ -1,1 +1,2 @@
-# historico-bitcoin-2010-2021
+%sql
+SELECT * FROM `workspace`.`default`.`bitcoin_historical_data_in_rupees`;
